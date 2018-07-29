@@ -1,6 +1,6 @@
 **Helpful Links:**    
 
-See the [preview screenshot](http://google.com) to see an idea of what this will look like in your browser window.  
+See the [preview screenshot](https://github.com/starryEcliipse/Random-CSS/blob/master/Preview.png) to see an idea of what this will look like in your browser window.  
 
 See the [license](https://creativecommons.org/licenses/by-nc/4.0/legalcode) for copyright info.  
 
